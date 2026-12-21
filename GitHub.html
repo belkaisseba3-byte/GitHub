@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .profile {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            width: 350px;
+            box-shadow: 0 10px 30px #0001;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: #6c63ff;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 35px;
+            margin: auto auto 20px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #777;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background: #6c63ff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #5148d8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+        <div class="avatar">👨‍💻</div>
+
+        <h1>About Me</h1>
+
+        <p>
+            Hello! I'm a web developer.
+            I love creating modern websites
+            using HTML, CSS and JavaScript.
+        </p>
+
+        <button onclick="showMessage()">
+            Say Hello
+        </button>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Hello! Thanks for visiting my page 😊");
+        }
+    </script>
+
+</body>
+</html>
